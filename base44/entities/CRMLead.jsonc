@@ -1,0 +1,59 @@
+{
+  "name": "CRMLead",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "company": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "Quotation",
+        "Property",
+        "Franchise",
+        "Consultancy",
+        "Referral",
+        "Other"
+      ],
+      "default": "Other"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "New",
+        "Contacted",
+        "Qualified",
+        "Converted",
+        "Lost"
+      ],
+      "default": "New"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "value": {
+      "type": "number",
+      "default": 0
+    },
+    "expected_close_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "assigned_to": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name",
+    "source"
+  ]
+}

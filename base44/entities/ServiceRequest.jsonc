@@ -1,0 +1,101 @@
+{
+  "name": "ServiceRequest",
+  "type": "object",
+  "properties": {
+    "client_name": {
+      "type": "string"
+    },
+    "client_email": {
+      "type": "string"
+    },
+    "client_phone": {
+      "type": "string"
+    },
+    "service_type": {
+      "type": "string",
+      "enum": [
+        "Business Registration",
+        "GST Registration",
+        "Trademark",
+        "ISO Certification",
+        "Company Registration",
+        "Startup India",
+        "MSME",
+        "Import Export",
+        "Food License",
+        "Drug License",
+        "Factory License",
+        "Shop License",
+        "Digital Marketing",
+        "Website Development",
+        "Mobile App Development",
+        "Accounting",
+        "Tax Filing",
+        "Legal Consultancy",
+        "Loan Assistance",
+        "Government Schemes",
+        "Start a Business",
+        "Expand Existing Business",
+        "Investment Planning",
+        "Market Research",
+        "Financial Planning",
+        "Business Automation",
+        "Digital Transformation",
+        "Franchise Guidance",
+        "Government Subsidies",
+        "Business Loan"
+      ],
+      "default": "Business Registration"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Solutions",
+        "Consultancy"
+      ],
+      "default": "Solutions"
+    },
+    "budget": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string"
+    },
+    "timeline": {
+      "type": "string"
+    },
+    "meeting_preference": {
+      "type": "string",
+      "enum": [
+        "Online",
+        "Offline",
+        "Video Call"
+      ],
+      "default": "Online"
+    },
+    "description": {
+      "type": "string"
+    },
+    "document_urls": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "New",
+        "In Progress",
+        "Completed",
+        "On Hold"
+      ],
+      "default": "New"
+    },
+    "assigned_to": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "client_name",
+    "client_phone",
+    "service_type"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "name": "Franchise",
+  "type": "object",
+  "properties": {
+    "company_name": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "default": "Retail"
+    },
+    "logo_url": {
+      "type": "string"
+    },
+    "investment_required": {
+      "type": "number",
+      "default": 0
+    },
+    "profit_margin": {
+      "type": "string"
+    },
+    "franchise_fee": {
+      "type": "number",
+      "default": 0
+    },
+    "eligibility": {
+      "type": "string"
+    },
+    "required_area": {
+      "type": "string"
+    },
+    "documents_required": {
+      "type": "string"
+    },
+    "support": {
+      "type": "string"
+    },
+    "training": {
+      "type": "string"
+    },
+    "approval_process": {
+      "type": "string"
+    },
+    "expected_roi": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "success_stories": {
+      "type": "string"
+    },
+    "faq": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Active",
+        "Inactive"
+      ],
+      "default": "Active"
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "company_name",
+    "category"
+  ]
+}

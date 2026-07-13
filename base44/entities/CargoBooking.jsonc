@@ -1,0 +1,146 @@
+{
+  "name": "CargoBooking",
+  "type": "object",
+  "properties": {
+    "booking_number": {
+      "type": "string"
+    },
+    "customer_id": {
+      "type": "string"
+    },
+    "customer_name": {
+      "type": "string"
+    },
+    "customer_phone": {
+      "type": "string"
+    },
+    "provider_id": {
+      "type": "string"
+    },
+    "provider_name": {
+      "type": "string"
+    },
+    "vehicle_id": {
+      "type": "string"
+    },
+    "vehicle_number": {
+      "type": "string"
+    },
+    "pickup_location": {
+      "type": "string"
+    },
+    "drop_location": {
+      "type": "string"
+    },
+    "pickup_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "pickup_time": {
+      "type": "string"
+    },
+    "goods_category": {
+      "type": "string",
+      "default": "Household Items"
+    },
+    "weight": {
+      "type": "string"
+    },
+    "length": {
+      "type": "string"
+    },
+    "width": {
+      "type": "string"
+    },
+    "height": {
+      "type": "string"
+    },
+    "vehicle_required": {
+      "type": "string",
+      "default": "Mini Truck"
+    },
+    "loading_help": {
+      "type": "boolean",
+      "default": false
+    },
+    "unloading_help": {
+      "type": "boolean",
+      "default": false
+    },
+    "insurance_required": {
+      "type": "boolean",
+      "default": false
+    },
+    "goods_photos": {
+      "type": "string"
+    },
+    "documents": {
+      "type": "string"
+    },
+    "estimated_value": {
+      "type": "number",
+      "default": 0
+    },
+    "preferred_budget": {
+      "type": "number",
+      "default": 0
+    },
+    "estimated_price": {
+      "type": "number",
+      "default": 0
+    },
+    "distance": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Requested",
+        "Accepted",
+        "Vehicle Assigned",
+        "Driver Started",
+        "Reached Pickup",
+        "Goods Loaded",
+        "In Transit",
+        "Reached Destination",
+        "Goods Delivered",
+        "Completed",
+        "Cancelled"
+      ],
+      "default": "Requested"
+    },
+    "payment_status": {
+      "type": "string",
+      "enum": [
+        "Pending",
+        "Paid",
+        "Failed",
+        "Refunded"
+      ],
+      "default": "Pending"
+    },
+    "payment_method": {
+      "type": "string",
+      "enum": [
+        "UPI",
+        "Card",
+        "Net Banking",
+        "Wallet",
+        "Cash on Delivery"
+      ],
+      "default": "UPI"
+    },
+    "special_requirements": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "booking_number",
+    "customer_name",
+    "pickup_location",
+    "drop_location",
+    "pickup_date",
+    "goods_category",
+    "vehicle_required"
+  ]
+}

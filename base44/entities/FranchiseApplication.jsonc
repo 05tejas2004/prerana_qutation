@@ -1,0 +1,63 @@
+{
+  "name": "FranchiseApplication",
+  "type": "object",
+  "properties": {
+    "applicant_name": {
+      "type": "string"
+    },
+    "applicant_email": {
+      "type": "string"
+    },
+    "applicant_phone": {
+      "type": "string"
+    },
+    "franchise_name": {
+      "type": "string"
+    },
+    "franchise_id": {
+      "type": "string"
+    },
+    "support_plan": {
+      "type": "string",
+      "enum": [
+        "Partial",
+        "Full"
+      ],
+      "default": "Partial"
+    },
+    "amount_paid": {
+      "type": "number",
+      "default": 0
+    },
+    "application_id": {
+      "type": "string"
+    },
+    "document_urls": {
+      "type": "string"
+    },
+    "assigned_executive": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Submitted",
+        "Document Review",
+        "In Progress",
+        "Approved",
+        "Completed",
+        "On Hold"
+      ],
+      "default": "Submitted"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "applicant_name",
+    "applicant_phone",
+    "franchise_name",
+    "support_plan"
+  ]
+}

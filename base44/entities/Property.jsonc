@@ -1,0 +1,104 @@
+{
+  "name": "Property",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "property_type": {
+      "type": "string",
+      "enum": [
+        "Residential",
+        "Commercial",
+        "Agricultural",
+        "Industrial"
+      ],
+      "default": "Residential"
+    },
+    "description": {
+      "type": "string"
+    },
+    "area": {
+      "type": "string"
+    },
+    "dimensions": {
+      "type": "string"
+    },
+    "village": {
+      "type": "string"
+    },
+    "taluk": {
+      "type": "string"
+    },
+    "district": {
+      "type": "string"
+    },
+    "state": {
+      "type": "string",
+      "default": "Karnataka"
+    },
+    "road_width": {
+      "type": "string"
+    },
+    "water": {
+      "type": "boolean",
+      "default": true
+    },
+    "electricity": {
+      "type": "boolean",
+      "default": true
+    },
+    "nearby_places": {
+      "type": "string"
+    },
+    "price": {
+      "type": "number"
+    },
+    "negotiable": {
+      "type": "boolean",
+      "default": true
+    },
+    "image_url": {
+      "type": "string"
+    },
+    "loan_eligible": {
+      "type": "boolean",
+      "default": true
+    },
+    "owner_name": {
+      "type": "string"
+    },
+    "owner_phone": {
+      "type": "string"
+    },
+    "owner_whatsapp": {
+      "type": "string"
+    },
+    "survey_number": {
+      "type": "string"
+    },
+    "owner_address": {
+      "type": "string"
+    },
+    "exact_location": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Active",
+        "Sold",
+        "Inactive"
+      ],
+      "default": "Active"
+    },
+    "listed_by": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "title",
+    "property_type",
+    "price"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "name": "RawMaterial",
+  "type": "object",
+  "properties": {
+    "product_name": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "default": "Steel"
+    },
+    "description": {
+      "type": "string"
+    },
+    "specifications": {
+      "type": "string"
+    },
+    "unit": {
+      "type": "string",
+      "default": "Kg"
+    },
+    "price": {
+      "type": "number",
+      "default": 0
+    },
+    "min_order_qty": {
+      "type": "number",
+      "default": 1
+    },
+    "available_qty": {
+      "type": "number",
+      "default": 0
+    },
+    "supplier_name": {
+      "type": "string"
+    },
+    "supplier_company": {
+      "type": "string"
+    },
+    "supplier_phone": {
+      "type": "string"
+    },
+    "supplier_email": {
+      "type": "string"
+    },
+    "supplier_location": {
+      "type": "string"
+    },
+    "supplier_gstin": {
+      "type": "string"
+    },
+    "image_url": {
+      "type": "string"
+    },
+    "gst_verified": {
+      "type": "boolean",
+      "default": false
+    },
+    "verified": {
+      "type": "boolean",
+      "default": false
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Active",
+        "Out of Stock",
+        "Inactive"
+      ],
+      "default": "Active"
+    }
+  },
+  "required": [
+    "product_name",
+    "category",
+    "price"
+  ]
+}

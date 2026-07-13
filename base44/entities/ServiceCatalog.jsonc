@@ -1,0 +1,45 @@
+{
+  "name": "ServiceCatalog",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Hardware",
+        "Software",
+        "AMC",
+        "Networking",
+        "Security",
+        "Support",
+        "Other"
+      ],
+      "default": "Other"
+    },
+    "description": {
+      "type": "string"
+    },
+    "unit": {
+      "type": "string",
+      "default": "Nos"
+    },
+    "rate": {
+      "type": "number",
+      "default": 0
+    },
+    "tax_rate": {
+      "type": "number",
+      "default": 18
+    },
+    "active": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "name",
+    "rate"
+  ]
+}

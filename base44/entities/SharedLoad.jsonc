@@ -1,0 +1,151 @@
+{
+  "name": "SharedLoad",
+  "type": "object",
+  "properties": {
+    "owner_id": {
+      "type": "string"
+    },
+    "owner_name": {
+      "type": "string"
+    },
+    "owner_phone": {
+      "type": "string"
+    },
+    "owner_email": {
+      "type": "string"
+    },
+    "owner_rating": {
+      "type": "number",
+      "default": 0
+    },
+    "verified_owner": {
+      "type": "boolean",
+      "default": false
+    },
+    "current_location": {
+      "type": "string"
+    },
+    "pickup_address": {
+      "type": "string"
+    },
+    "destination": {
+      "type": "string"
+    },
+    "destination_address": {
+      "type": "string"
+    },
+    "departure_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "departure_time": {
+      "type": "string"
+    },
+    "estimated_arrival_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "estimated_arrival_time": {
+      "type": "string"
+    },
+    "vehicle_type": {
+      "type": "string",
+      "default": "Mini Truck"
+    },
+    "vehicle_number": {
+      "type": "string"
+    },
+    "vehicle_capacity": {
+      "type": "string"
+    },
+    "available_space": {
+      "type": "string",
+      "default": "500 Kg"
+    },
+    "volume_length": {
+      "type": "string"
+    },
+    "volume_width": {
+      "type": "string"
+    },
+    "volume_height": {
+      "type": "string"
+    },
+    "goods_allowed": {
+      "type": "string"
+    },
+    "pricing_type": {
+      "type": "string",
+      "enum": [
+        "Per KG",
+        "Fixed"
+      ],
+      "default": "Fixed"
+    },
+    "price_per_kg": {
+      "type": "number",
+      "default": 0
+    },
+    "fixed_price": {
+      "type": "number",
+      "default": 0
+    },
+    "special_instructions": {
+      "type": "string"
+    },
+    "vehicle_photo_url": {
+      "type": "string"
+    },
+    "cargo_photo_url": {
+      "type": "string"
+    },
+    "route_photo_url": {
+      "type": "string"
+    },
+    "max_stops": {
+      "type": "number",
+      "default": 1
+    },
+    "current_route": {
+      "type": "string"
+    },
+    "expected_route": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Active",
+        "Paused",
+        "Booked",
+        "Completed",
+        "Cancelled"
+      ],
+      "default": "Active"
+    },
+    "views": {
+      "type": "number",
+      "default": 0
+    },
+    "distance_km": {
+      "type": "number",
+      "default": 0
+    },
+    "estimated_delivery_hours": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "owner_name",
+    "current_location",
+    "pickup_address",
+    "destination",
+    "destination_address",
+    "departure_date",
+    "departure_time",
+    "vehicle_type",
+    "available_space",
+    "pricing_type"
+  ]
+}

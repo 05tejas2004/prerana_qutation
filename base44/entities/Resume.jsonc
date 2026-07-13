@@ -1,0 +1,64 @@
+{
+  "name": "Resume",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "job_title": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "education": {
+      "type": "string"
+    },
+    "experience": {
+      "type": "string"
+    },
+    "projects": {
+      "type": "string"
+    },
+    "skills": {
+      "type": "string"
+    },
+    "certifications": {
+      "type": "string"
+    },
+    "achievements": {
+      "type": "string"
+    },
+    "languages": {
+      "type": "string"
+    },
+    "references": {
+      "type": "string"
+    },
+    "template": {
+      "type": "string",
+      "default": "professional"
+    },
+    "resume_type": {
+      "type": "string",
+      "default": "Experienced"
+    },
+    "ai_optimized": {
+      "type": "boolean",
+      "default": false
+    },
+    "resume_score": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "full_name"
+  ]
+}

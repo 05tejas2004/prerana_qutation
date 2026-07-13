@@ -1,0 +1,81 @@
+{
+  "name": "PropertyListingRequest",
+  "type": "object",
+  "properties": {
+    "owner_name": {
+      "type": "string"
+    },
+    "owner_phone": {
+      "type": "string"
+    },
+    "owner_email": {
+      "type": "string"
+    },
+    "property_type": {
+      "type": "string",
+      "enum": [
+        "Residential",
+        "Commercial",
+        "Agricultural",
+        "Industrial"
+      ],
+      "default": "Residential"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "area": {
+      "type": "string"
+    },
+    "dimensions": {
+      "type": "string"
+    },
+    "village": {
+      "type": "string"
+    },
+    "district": {
+      "type": "string"
+    },
+    "state": {
+      "type": "string",
+      "default": "Karnataka"
+    },
+    "road_width": {
+      "type": "string"
+    },
+    "expected_price": {
+      "type": "number"
+    },
+    "image_urls": {
+      "type": "string"
+    },
+    "document_urls": {
+      "type": "string"
+    },
+    "message": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Pending",
+        "Approved",
+        "Rejected",
+        "More Info Needed"
+      ],
+      "default": "Pending"
+    },
+    "admin_notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "owner_name",
+    "owner_phone",
+    "property_type",
+    "expected_price"
+  ]
+}

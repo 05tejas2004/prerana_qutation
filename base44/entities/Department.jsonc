@@ -1,0 +1,34 @@
+{
+  "name": "Department",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "department_head": {
+      "type": "string"
+    },
+    "employee_count": {
+      "type": "number",
+      "default": 0
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Active",
+        "Inactive"
+      ],
+      "default": "Active"
+    },
+    "color_code": {
+      "type": "string",
+      "default": "#0a3d2e"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

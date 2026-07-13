@@ -1,0 +1,91 @@
+{
+  "name": "Employee",
+  "type": "object",
+  "properties": {
+    "employee_id": {
+      "type": "string"
+    },
+    "full_name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "photo_url": {
+      "type": "string"
+    },
+    "department": {
+      "type": "string",
+      "default": "General"
+    },
+    "designation": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string",
+      "default": "Employee"
+    },
+    "manager": {
+      "type": "string"
+    },
+    "joining_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "skills": {
+      "type": "string"
+    },
+    "experience_years": {
+      "type": "number",
+      "default": 0
+    },
+    "salary": {
+      "type": "number",
+      "default": 0
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Active",
+        "Suspended",
+        "Inactive"
+      ],
+      "default": "Active"
+    },
+    "current_projects": {
+      "type": "string"
+    },
+    "completed_projects": {
+      "type": "number",
+      "default": 0
+    },
+    "attendance_status": {
+      "type": "string",
+      "enum": [
+        "Present",
+        "Absent",
+        "On Leave",
+        "Remote"
+      ],
+      "default": "Present"
+    },
+    "performance_score": {
+      "type": "number",
+      "default": 0
+    },
+    "documents": {
+      "type": "string"
+    },
+    "user_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "full_name",
+    "department",
+    "designation"
+  ]
+}

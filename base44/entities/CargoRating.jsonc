@@ -1,0 +1,44 @@
+{
+  "name": "CargoRating",
+  "type": "object",
+  "properties": {
+    "booking_id": {
+      "type": "string"
+    },
+    "rated_by_id": {
+      "type": "string"
+    },
+    "rated_by_name": {
+      "type": "string"
+    },
+    "rated_by_role": {
+      "type": "string"
+    },
+    "target_id": {
+      "type": "string"
+    },
+    "target_name": {
+      "type": "string"
+    },
+    "driver_rating": {
+      "type": "number",
+      "default": 0
+    },
+    "vehicle_rating": {
+      "type": "number",
+      "default": 0
+    },
+    "overall_rating": {
+      "type": "number",
+      "default": 0
+    },
+    "comment": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "booking_id",
+    "rated_by_id",
+    "overall_rating"
+  ]
+}

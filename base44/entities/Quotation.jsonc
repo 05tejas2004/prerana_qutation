@@ -1,0 +1,95 @@
+{
+  "name": "Quotation",
+  "type": "object",
+  "properties": {
+    "quotation_number": {
+      "type": "string"
+    },
+    "client_name": {
+      "type": "string"
+    },
+    "client_company": {
+      "type": "string"
+    },
+    "client_email": {
+      "type": "string"
+    },
+    "client_phone": {
+      "type": "string"
+    },
+    "client_address": {
+      "type": "string"
+    },
+    "quotation_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "valid_until": {
+      "type": "string",
+      "format": "date"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "Solution",
+        "AMC"
+      ],
+      "default": "Solution"
+    },
+    "items": {
+      "type": "string"
+    },
+    "subtotal": {
+      "type": "number"
+    },
+    "discount": {
+      "type": "number",
+      "default": 0
+    },
+    "tax_rate": {
+      "type": "number",
+      "default": 18
+    },
+    "tax_amount": {
+      "type": "number"
+    },
+    "total": {
+      "type": "number"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "terms": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Sent",
+        "Accepted",
+        "Rejected"
+      ],
+      "default": "Draft"
+    },
+    "amc_start_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "amc_end_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "amc_visit_count": {
+      "type": "number"
+    },
+    "amc_coverage": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "client_name",
+    "quotation_date",
+    "type"
+  ]
+}

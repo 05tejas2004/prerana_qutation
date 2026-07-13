@@ -1,0 +1,80 @@
+{
+  "name": "CargoProvider",
+  "type": "object",
+  "properties": {
+    "provider_name": {
+      "type": "string"
+    },
+    "business_name": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "driving_license": {
+      "type": "string"
+    },
+    "aadhaar": {
+      "type": "string"
+    },
+    "pan": {
+      "type": "string"
+    },
+    "gst": {
+      "type": "string"
+    },
+    "current_location": {
+      "type": "string"
+    },
+    "available_routes": {
+      "type": "string"
+    },
+    "rc_url": {
+      "type": "string"
+    },
+    "insurance_url": {
+      "type": "string"
+    },
+    "fitness_url": {
+      "type": "string"
+    },
+    "vehicle_image_urls": {
+      "type": "string"
+    },
+    "approval_status": {
+      "type": "string",
+      "enum": [
+        "Pending",
+        "Approved",
+        "Rejected"
+      ],
+      "default": "Pending"
+    },
+    "rating": {
+      "type": "number",
+      "default": 0
+    },
+    "completed_trips": {
+      "type": "number",
+      "default": 0
+    },
+    "user_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Active",
+        "Inactive"
+      ],
+      "default": "Active"
+    }
+  },
+  "required": [
+    "provider_name",
+    "phone"
+  ]
+}

@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 98%;
+    --foreground: 158 30% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 158 30% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 158 30% 10%;
+    --primary: 158 66% 14%;
+    --primary-foreground: 46 68% 95%;
+    --secondary: 40 33% 96%;
+    --secondary-foreground: 158 66% 14%;
+    --muted: 158 10% 95%;
+    --muted-foreground: 158 5% 45%;
+    --accent: 46 68% 47%;
+    --accent-foreground: 158 66% 10%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 158 10% 90%;
+    --input: 158 10% 90%;
+    --ring: 46 68% 47%;
+    --radius: 0.75rem;
+    --font-heading: 'Sora', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --font-display: 'Sora', sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --chart-1: 158 66% 30%;
+    --chart-2: 46 68% 47%;
+    --chart-3: 190 60% 40%;
+    --chart-4: 280 50% 55%;
+    --chart-5: 0 70% 50%;
+    --sidebar-background: 158 66% 14%;
+    --sidebar-foreground: 46 68% 90%;
+    --sidebar-primary: 46 68% 47%;
+    --sidebar-primary-foreground: 158 66% 8%;
+    --sidebar-accent: 46 30% 20%;
+    --sidebar-accent-foreground: 46 68% 95%;
+    --sidebar-border: 0 0% 100% / 0.08;
+    --sidebar-ring: 46 68% 47%;
+  }
+
+  .dark {
+    --background: 158 40% 5%;
+    --foreground: 46 30% 95%;
+    --card: 158 35% 8%;
+    --card-foreground: 46 30% 95%;
+    --popover: 158 35% 8%;
+    --popover-foreground: 46 30% 95%;
+    --primary: 46 68% 47%;
+    --primary-foreground: 158 66% 8%;
+    --secondary: 158 30% 12%;
+    --secondary-foreground: 46 30% 95%;
+    --muted: 158 30% 12%;
+    --muted-foreground: 158 10% 60%;
+    --accent: 46 68% 47%;
+    --accent-foreground: 158 66% 8%;
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 158 30% 15%;
+    --input: 158 30% 15%;
+    --ring: 46 68% 47%;
+    --chart-1: 46 68% 47%;
+    --chart-2: 158 50% 35%;
+    --chart-3: 190 50% 45%;
+    --chart-4: 280 45% 55%;
+    --chart-5: 0 60% 50%;
+    --sidebar-background: 158 45% 5%;
+    --sidebar-foreground: 46 30% 90%;
+    --sidebar-primary: 46 68% 47%;
+    --sidebar-primary-foreground: 158 66% 8%;
+    --sidebar-accent: 158 30% 10%;
+    --sidebar-accent-foreground: 46 68% 95%;
+    --sidebar-border: 0 0% 100% / 0.06;
+    --sidebar-ring: 46 68% 47%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+  .glass-dark {
+    background: rgba(10, 61, 46, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(201, 162, 39, 0.25) transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 5px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: rgba(201, 162, 39, 0.25);
+    border-radius: 4px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}

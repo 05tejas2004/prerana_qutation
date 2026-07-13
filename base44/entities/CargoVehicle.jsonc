@@ -1,0 +1,67 @@
+{
+  "name": "CargoVehicle",
+  "type": "object",
+  "properties": {
+    "provider_id": {
+      "type": "string"
+    },
+    "provider_name": {
+      "type": "string"
+    },
+    "vehicle_type": {
+      "type": "string",
+      "default": "Mini Truck"
+    },
+    "vehicle_number": {
+      "type": "string"
+    },
+    "vehicle_capacity": {
+      "type": "string"
+    },
+    "current_location": {
+      "type": "string"
+    },
+    "available_routes": {
+      "type": "string"
+    },
+    "vehicle_image_url": {
+      "type": "string"
+    },
+    "rc_url": {
+      "type": "string"
+    },
+    "insurance_url": {
+      "type": "string"
+    },
+    "fitness_url": {
+      "type": "string"
+    },
+    "approval_status": {
+      "type": "string",
+      "enum": [
+        "Pending",
+        "Approved",
+        "Rejected"
+      ],
+      "default": "Pending"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Available",
+        "On Trip",
+        "Inactive"
+      ],
+      "default": "Available"
+    },
+    "rating": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "provider_id",
+    "vehicle_type",
+    "vehicle_number"
+  ]
+}

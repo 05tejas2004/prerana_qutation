@@ -1,0 +1,77 @@
+{
+  "name": "Project",
+  "type": "object",
+  "properties": {
+    "project_name": {
+      "type": "string"
+    },
+    "project_code": {
+      "type": "string"
+    },
+    "client_name": {
+      "type": "string"
+    },
+    "client_contact": {
+      "type": "string"
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "expected_completion_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "Low",
+        "Medium",
+        "High",
+        "Critical"
+      ],
+      "default": "Medium"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Not Started",
+        "In Progress",
+        "On Hold",
+        "Completed",
+        "Cancelled"
+      ],
+      "default": "Not Started"
+    },
+    "category": {
+      "type": "string",
+      "default": "Website Development"
+    },
+    "requirements_text": {
+      "type": "string"
+    },
+    "requirement_files": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "assigned_employee_ids": {
+      "type": "string"
+    },
+    "assigned_employee_names": {
+      "type": "string"
+    },
+    "completion_percentage": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "project_name",
+    "project_code",
+    "priority",
+    "status",
+    "category"
+  ]
+}

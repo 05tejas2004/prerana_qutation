@@ -1,0 +1,71 @@
+{
+  "name": "DailyWorkUpdate",
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string"
+    },
+    "project_name": {
+      "type": "string"
+    },
+    "employee_id": {
+      "type": "string"
+    },
+    "employee_name": {
+      "type": "string"
+    },
+    "update_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "hours_worked": {
+      "type": "number",
+      "default": 0
+    },
+    "task_performed": {
+      "type": "string"
+    },
+    "detailed_description": {
+      "type": "string"
+    },
+    "problems_faced": {
+      "type": "string"
+    },
+    "need_help": {
+      "type": "boolean",
+      "default": false
+    },
+    "tomorrow_plan": {
+      "type": "string"
+    },
+    "completion_percentage": {
+      "type": "number",
+      "default": 0
+    },
+    "screenshot_urls": {
+      "type": "string"
+    },
+    "file_urls": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Submitted",
+        "Approved",
+        "Rejected",
+        "Changes Requested"
+      ],
+      "default": "Submitted"
+    },
+    "admin_comment": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "project_id",
+    "employee_id",
+    "update_date",
+    "task_performed"
+  ]
+}

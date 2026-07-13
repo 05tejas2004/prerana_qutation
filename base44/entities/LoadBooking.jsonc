@@ -1,0 +1,109 @@
+{
+  "name": "LoadBooking",
+  "type": "object",
+  "properties": {
+    "load_id": {
+      "type": "string"
+    },
+    "load_owner_id": {
+      "type": "string"
+    },
+    "load_owner_name": {
+      "type": "string"
+    },
+    "customer_id": {
+      "type": "string"
+    },
+    "customer_name": {
+      "type": "string"
+    },
+    "customer_phone": {
+      "type": "string"
+    },
+    "customer_email": {
+      "type": "string"
+    },
+    "route_from": {
+      "type": "string"
+    },
+    "route_to": {
+      "type": "string"
+    },
+    "departure_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "vehicle_type": {
+      "type": "string"
+    },
+    "available_space": {
+      "type": "string"
+    },
+    "unlock_fee": {
+      "type": "number",
+      "default": 199
+    },
+    "agreed_price": {
+      "type": "number",
+      "default": 0
+    },
+    "payment_method": {
+      "type": "string",
+      "enum": [
+        "UPI",
+        "Credit Card",
+        "Debit Card",
+        "Net Banking",
+        "Wallet"
+      ],
+      "default": "UPI"
+    },
+    "payment_status": {
+      "type": "string",
+      "enum": [
+        "Pending",
+        "Paid",
+        "Failed",
+        "Refunded"
+      ],
+      "default": "Pending"
+    },
+    "unlocked": {
+      "type": "boolean",
+      "default": false
+    },
+    "invoice_number": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Requested",
+        "Accepted",
+        "Rejected",
+        "Booked",
+        "In Transit",
+        "Completed",
+        "Cancelled"
+      ],
+      "default": "Requested"
+    },
+    "rating": {
+      "type": "number",
+      "default": 0
+    },
+    "review": {
+      "type": "string"
+    },
+    "special_requirements": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "load_id",
+    "customer_name",
+    "route_from",
+    "route_to",
+    "departure_date"
+  ]
+}
